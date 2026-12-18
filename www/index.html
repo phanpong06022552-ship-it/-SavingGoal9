@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>วางแผนการออม</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>วางแผนการออม</h1>
+
+    <section class="card">
+      <label for="goalInput">ตั้งเป้าหมายยอดออม (บาท)</label>
+      <div class="row">
+        <input type="number" id="goalInput" min="1" step="1" placeholder="เช่น 5000" />
+        <button id="saveGoalBtn" type="button">บันทึกเป้า</button>
+      </div>
+    </section>
+
+    <section class="card summary">
+      <div class="stats">
+        <div><span>ออมแล้ว:</span> <strong id="savedAmount">0</strong> บาท</div>
+        <div><span>เป้าหมาย:</span> <strong id="goalAmount">0</strong> บาท</div>
+      </div>
+      <div class="progress-bar">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+      <p id="progressText">ความคืบหน้า 0%</p>
+    </section>
+
+    <section class="card">
+      <label for="amountInput">บันทึกยอดออมหรือถอน (บาท)</label>
+      <div class="row">
+        <input type="number" id="amountInput" step="1" placeholder="ใส่บวกเพื่อออม / ลบเพื่อถอน" />
+        <button id="addTxBtn" type="button">บันทึก</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>รายการล่าสุด</h2>
+      <ul id="historyList" class="history-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
